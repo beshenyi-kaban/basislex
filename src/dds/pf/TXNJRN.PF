@@ -1,0 +1,22 @@
+     A**FREE
+     A* TXNJRN - Trade & corporate-action journal (immutable, append-only).
+     A          R TXNJRNR
+     A            TXN_ID        15P 0
+     A            TXN_ACCT      10A
+     A            TXN_CUSIP      9A
+     A            TXN_SYM       12A
+     A            TXN_TYPE       4A         TEXT('BUY/SELL/SHRT/COVR/CA')
+     A            TXN_TRD_DT     8P 0
+     A            TXN_SET_DT     8P 0
+     A            TXN_QTY       15P 4
+     A            TXN_PRICE     15P 6
+     A            TXN_GROSS     15P 2
+     A            TXN_FEES      15P 2
+     A            TXN_NET       15P 2       TEXT('Signed: + buy / - sell')
+     A            TXN_CCY        3A
+     A            TXN_FX        11P 6
+     A            TXN_CA_CODE    8A         TEXT('CA event code')
+     A            TXN_REF       30A         TEXT('External reference')
+     A            TXN_USER      10A
+     A            TXN_TS         Z
+     A          K TXN_ID

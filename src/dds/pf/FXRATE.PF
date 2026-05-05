@@ -1,0 +1,10 @@
+     A**FREE
+     A* FXRATE - WM/Reuters 4 p.m. London fix, settlement-date keyed.
+     A          R FXRATER
+     A            FX_DATE        8P 0       TEXT('YYYYMMDD value date')
+     A            FX_CCY         3A         TEXT('Foreign ccy')
+     A            FX_RATE       11P 6       TEXT('FCY per 1 USD')
+     A            FX_SRC         8A
+     A            FX_TS          Z
+     A          K FX_DATE
+     A          K FX_CCY

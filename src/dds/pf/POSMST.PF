@@ -1,0 +1,15 @@
+     A**FREE
+     A* POSMST - Position master. One row per (account, security).
+     A* Maintains running totals used by AVGC method and quick lookups.
+     A          R POSMSTR
+     A            POS_ACCT      10A
+     A            POS_CUSIP      9A
+     A            POS_SYM       12A
+     A            POS_QTY       15P 4       TEXT('Net long/short qty')
+     A            POS_AVG_COST  15P 6       TEXT('Avg cost per share')
+     A            POS_TOT_COST  15P 2       TEXT('Sum of open lot costs')
+     A            POS_METHOD     4A
+     A            POS_LAST_TXN  15P 0
+     A            POS_UPD_TS     Z
+     A          K POS_ACCT
+     A          K POS_CUSIP

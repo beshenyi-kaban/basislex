@@ -1,0 +1,21 @@
+     A**FREE
+     A* LOTHST - Closed-lot history. One row per relief event.
+     A          R LOTHSTR
+     A            HST_SEQ       15P 0       TEXT('Surrogate seq')
+     A            HST_LOT_ID    15P 0       TEXT('FK to LOTMST.LOT_ID')
+     A            HST_ACCT      10A
+     A            HST_CUSIP      9A
+     A            HST_SYM       12A
+     A            HST_ACQ_DT     8P 0
+     A            HST_DSP_DT     8P 0       TEXT('Disposal trade date')
+     A            HST_SET_DT     8P 0       TEXT('Disposal settle date')
+     A            HST_QTY       15P 4       TEXT('Quantity relieved')
+     A            HST_PROCEEDS  15P 2       TEXT('Net proceeds USD')
+     A            HST_COST      15P 2       TEXT('Cost relieved USD')
+     A            HST_REAL_PL   15P 2       TEXT('Realized P/L USD')
+     A            HST_HP_LONG    1A         TEXT('Y=long-term, N=short')
+     A            HST_WASH_DIS  15P 2       TEXT('Wash-sale disallowed')
+     A            HST_REPL_LOT  15P 0       TEXT('Replacement lot id')
+     A            HST_FORM_BOX   1A         TEXT('1099-B box A/B/C/D/E/F')
+     A            HST_UPD_TS     Z
+     A          K HST_SEQ

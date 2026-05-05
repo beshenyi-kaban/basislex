@@ -1,0 +1,25 @@
+     A**FREE
+     A* LOTMST - Open tax-lot master.
+     A* One row per acquisition lot still open (qty > 0).
+     A* Closed (fully relieved) lots roll to LOTHST.
+     A*
+     A          R LOTMSTR
+     A            LOT_ID        15P 0       TEXT('Surrogate lot id')
+     A            LOT_ACCT      10A         TEXT('Account number')
+     A            LOT_CUSIP      9A         TEXT('CUSIP-9')
+     A            LOT_SYM       12A         TEXT('Trading symbol')
+     A            LOT_ACQ_DT     8P 0       TEXT('Acquisition date YYYYMMDD')
+     A            LOT_SET_DT     8P 0       TEXT('Settle date YYYYMMDD')
+     A            LOT_QTY       15P 4       TEXT('Open quantity')
+     A            LOT_ORIG_QTY  15P 4       TEXT('Original quantity')
+     A            LOT_COST      15P 2       TEXT('Remaining cost basis')
+     A            LOT_ORIG_CST  15P 2       TEXT('Original cost basis')
+     A            LOT_CCY        3A         TEXT('Lot currency ISO 4217')
+     A            LOT_FX_ACQ    11P 6       TEXT('Acq-date FX to USD')
+     A            LOT_COVERED    1A         TEXT('Y=covered N=non-covered')
+     A            LOT_METHOD     4A         TEXT('FIFO/LIFO/SPEC/AVGC')
+     A            LOT_WASH_ADJ  15P 2       TEXT('§1091(d) deferred basis')
+     A            LOT_HP_START   8P 0       TEXT('Holding-period start')
+     A            LOT_SRC_TXN   15P 0       TEXT('Originating TXNJRN id')
+     A            LOT_UPD_TS     Z          TEXT('Last update ts')
+     A          K LOT_ID

@@ -1,0 +1,17 @@
+     A**FREE
+     A* WASHQ - Wash-sale candidate queue.
+     A* Loss sales are written here pending a 30-day forward replacement
+     A* search. Once the forward window closes (T+30 trading days) the
+     A* row is purged.
+     A          R WASHQR
+     A            WSH_SEQ       15P 0
+     A            WSH_LOT_ID    15P 0       TEXT('Closed loss lot id')
+     A            WSH_ACCT      10A
+     A            WSH_CUSIP      9A
+     A            WSH_DSP_DT     8P 0
+     A            WSH_QTY       15P 4
+     A            WSH_LOSS      15P 2       TEXT('Negative number')
+     A            WSH_REM_QTY   15P 4       TEXT('Remaining unmatched qty')
+     A            WSH_STATUS     1A         TEXT('O=open M=matched X=expired')
+     A            WSH_UPD_TS     Z
+     A          K WSH_SEQ
